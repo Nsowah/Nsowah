@@ -9,7 +9,7 @@ Software Engineer · Systems Auditor · Cybersecurity Professional
 
 💞️ Looking to collaborate on — Enterprise-grade web & mobile products, cloud-native projects, and scalable backend systems.
 
-📫 Reach me — Ayao101998@gmail.com · +(233)-556195661
+📫 Reach me — Ayao101998@gmail.com
 
 <!---
 Nsowah/Nsowah is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
